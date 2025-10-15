@@ -7,8 +7,8 @@ function generateUniqueValue(base: string) {
 }
 
 test("OH-0033", async ({ page }) => {
-  const username = generateUniqueValue("user"); // Например, alex1695653953456
-  const email = `${username}`; // Используем тот же уникальный суффикс для email
+  const username = generateUniqueValue("user");
+  const email = `${username}`;
 
   await page.goto("https://demo.learnwebdriverio.com/register");
   await page
